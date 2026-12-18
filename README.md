@@ -1,8 +1,10 @@
-# KeyChat
+# KEYCHAT · Flutter AI chat
 
-A small Flutter chat app that uses **your own API key**: paste a key once, keep
-it on the device, and chat with the model anytime. No account, no backend — the
-phone talks straight to the provider.
+Choose a model, send a message and watch the reply arrive. You can interrupt a long response without leaving the conversation. KEYCHAT connects directly to an OpenAI-compatible endpoint using the user's own API key.
+
+[View the interface](https://safeeullahk.github.io/app-development-portfolio/#keychat) · [More Flutter projects](https://safeeullahk.github.io/app-development-portfolio/)
+
+<img src="https://safeeullahk.github.io/app-development-portfolio/images/keychat/keychat-2.jpg" width="230" alt="KEYCHAT panel with a new chat button and model profiles">
 
 ## What it does
 
@@ -19,7 +21,8 @@ phone talks straight to the provider.
 ## Run it
 
 ```sh
-cd flutter_chat
+git clone https://github.com/safeeullahk/KEYCHAT.git
+cd KEYCHAT
 flutter pub get
 flutter run            # pick a connected device or emulator
 ```
@@ -29,6 +32,12 @@ Build an installable APK:
 ```sh
 flutter build apk --release
 ```
+
+## Try the streaming flow
+
+1. Configure a trusted endpoint and a compatible model. Use your own key and check the provider's usage fees.
+2. Ask for a ten-item packing list. Check that text appears while the response is still arriving.
+3. Press Stop, then send a second message to check the chat is still usable.
 
 ## Layout
 
